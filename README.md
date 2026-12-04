@@ -6,7 +6,7 @@
   <em>
     Ph.D. Researcher in <strong>Computer Science</strong> — <strong>Artificial Intelligence</strong> 🎓<br/>
     M.Sc. Eng. in <strong>Data Science</strong> | B.Sc. in <strong>Mathematics</strong> | Postgraduate in <strong>Cybersecurity</strong><br/>
-    Passionate about the <strong>intersection of AI & Security</strong> 🔐🤖
+    Researching the <strong>evaluation of Large Language Models</strong>: stability and faithfulness of LLM explanations 🤖
   </em>
 </p>
 
@@ -57,6 +57,7 @@ During my studies (and independently), I've had the opportunity to work with:-->
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Books.png" alt="📚" width="30" height="30" /> Fields of Study & Interests
 
+- **LLM Evaluation** and **Explainability**
 - **Data Exploration** and **Big Data Analysis**  
 - **Neural Networks** and **Deep Learning**  
 - **Machine Learning**
