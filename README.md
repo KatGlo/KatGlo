@@ -1,13 +1,6 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=FF1CF7&center=true&vCenter=true&width=600&lines=Hello+there!+%F0%9F%91%8B;I'm+Kasia" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=FF1CF7&center=true&vCenter=true&width=600&lines=Hello+there!+%F0%9F%91%8B+I'm+Kasia;Data+%26+AI+Engineer;PhD+Researcher" alt="Hello there! I'm Kasia: Data &amp; AI Engineer, PhD Researcher" />
 </h1>
-
-<p align="center">
-  <em>
-    <strong>Data & AI Engineer</strong> | Ph.D. Student in <strong>Information and Communication Technology</strong> at AGH University 🎓<br/>
-    M.Sc. in <strong>Computer Science — Data Science</strong> | B.Sc. in <strong>Applied Mathematics</strong> | Postgraduate Studies in <strong>Cybersecurity in Practice</strong><br/>
-  </em>
-</p>
 
 ---
 
