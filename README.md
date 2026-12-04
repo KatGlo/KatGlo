@@ -6,7 +6,6 @@
   <em>
     <strong>Data & AI Engineer</strong> | Ph.D. Student in <strong>Information and Communication Technology</strong> at AGH University 🎓<br/>
     M.Sc. in <strong>Computer Science — Data Science</strong> | B.Sc. in <strong>Applied Mathematics</strong> | Postgraduate Studies in <strong>Cybersecurity in Practice</strong><br/>
-    Researching the <strong>evaluation of Large Language Models</strong>: stability and faithfulness of LLM explanations 🤖
   </em>
 </p>
 
